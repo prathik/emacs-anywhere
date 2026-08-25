@@ -25,18 +25,18 @@ done
 
 check_installed() { hash $1 &> /dev/null; }
 
-AW_PATH=$HOME/.emacs-anywhere
+AW_PATH="$HOME/.emacs-anywhere"
 DOC_PATH=/tmp/emacs-anywhere
 
 ###
 # uninstall
 ###
 
-rm -rf $AW_PATH $DOC_PATH
+rm -rf "$AW_PATH" "$DOC_PATH"
 
 # OSX uninstall
 if [[ $OSTYPE == "darwin"* ]]; then
-  rm -rf $HOME/Library/Services/EmacsAnywhere.workflow
+  rm -rf "$HOME/Library/Services/EmacsAnywhere.workflow"
 fi
 
 echo "emacs-anywhere has been successfully uninstalled!"
